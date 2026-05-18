@@ -40,39 +40,39 @@
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│                  STREAMLIT DASHBOARD                 │
-│  Live Market │ Forecast │ Volatility │ Risk │ Alerts │
+│                  STREAMLIT DASHBOARD                │
+│  Live Market │ Forecast │ Volatility │ Risk │ Alerts│
 └──────────────────────┬──────────────────────────────┘
                        │
 ┌──────────────────────┴──────────────────────────────┐
-│                   FASTAPI BACKEND                    │
-│     /market  /analytics  /forecast  /agents  /alerts │
+│                   FASTAPI BACKEND                   │
+│     /market  /analytics  /forecast  /agents  /alerts│
 └──────────────────────┬──────────────────────────────┘
                        │
 ┌──────────────────────┴──────────────────────────────┐
-│              CORE INTELLIGENCE ENGINE                │
-│                                                      │
-│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐  │
-│  │ Market   │  │Analytics │  │  AI Forecasting  │  │
-│  │ Data     │  │ Engine   │  │  LSTM+Transformer │  │
-│  │ Ingestion│  │ 25+ TIs  │  │  MC Dropout CI   │  │
-│  └──────────┘  └──────────┘  └──────────────────┘  │
-│                                                      │
+│              CORE INTELLIGENCE ENGINE               │
+│                                                     │
+│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
+│  │ Market   │  │Analytics │  │  AI Forecasting  │   │
+│  │ Data     │  │ Engine   │  │  LSTM+Transformer│   │
+│  │ Ingestion│  │ 25+ TIs  │  │  MC Dropout CI   │   │
+│  └──────────┘  └──────────┘  └──────────────────┘   │
+│                                                     │
 │  ┌──────────────────────────────────────────────┐   │
-│  │         AUTONOMOUS AGENT ORCHESTRATOR         │   │
-│  │  Volatility │ Risk │ Strategy │ Sentiment │   │   │
-│  │  Execution Watchdog │ Alert Aggregation    │   │   │
+│  │         AUTONOMOUS AGENT ORCHESTRATOR        │   │
+│  │  Volatility │ Risk │ Strategy │ Sentiment    │   │   
+│  │  Execution Watchdog │ Alert Aggregation│    ]│   │
 │  └──────────────────────────────────────────────┘   │
-│                                                      │
-│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐  │
-│  │Backtesting│ │  Regime  │  │   Volatility     │  │
-│  │ Engine   │  │ Detection│  │   Analysis       │  │
-│  └──────────┘  └──────────┘  └──────────────────┘  │
+│                                                     │
+│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
+│  │Backtesting│ │  Regime  │  │   Volatility     │   │
+│  │ Engine   │  │ Detection│  │   Analysis       │   │
+│  └──────────┘  └──────────┘  └──────────────────┘   │
 └──────────────────────┬──────────────────────────────┘
                        │
 ┌──────────────────────┴──────────────────────────────┐
-│              DATA & STORAGE LAYER                    │
-│     PostgreSQL  │  Redis  │  Parquet Cache           │
+│              DATA & STORAGE LAYER                   │
+│     PostgreSQL  │  Redis  │  Parquet Cache          │
 └─────────────────────────────────────────────────────┘
 ```
 
