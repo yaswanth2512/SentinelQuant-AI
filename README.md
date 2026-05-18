@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">🛡️ SentinelQuant AI</h1>
+  <h1 align="center">SentinelQuant AI</h1>
   <p align="center"><strong>Autonomous Crypto Market Monitoring and Strategy Intelligence Platform</strong></p>
   <p align="center">
     <em>Next-generation AI-powered quantitative research infrastructure for institutional-grade crypto market intelligence</em>
@@ -25,18 +25,18 @@
 
 | Capability | Description |
 |---|---|
-| 📊 **Multi-Exchange Data Ingestion** | Real-time OHLCV, tickers, and order book data via CCXT |
-| 📈 **Quantitative Analytics Engine** | 25+ technical indicators, volatility estimators, regime detection |
-| 🤖 **AI Forecasting** | LSTM + Transformer ensemble with MC Dropout confidence intervals |
-| 🛡️ **5 Autonomous Agents** | Volatility, Risk, Strategy, Sentiment, Execution monitoring |
-| 🔄 **Backtesting Laboratory** | Event-driven backtesting with walk-forward analysis |
-| 🧠 **AI-Powered Intelligence** | Automated market briefings, anomaly explanations, alert prioritization |
-| 📉 **Risk Management** | Sharpe, Sortino, VaR, CVaR, drawdown analysis |
-| 🚨 **Autonomous Alerts** | Severity-scored alerts with cooldown and prioritization |
+| **Multi-Exchange Data Ingestion** | Real-time OHLCV, tickers, and order book data via CCXT |
+| **Quantitative Analytics Engine** | 25+ technical indicators, volatility estimators, regime detection |
+| **AI Forecasting** | LSTM + Transformer ensemble with MC Dropout confidence intervals |
+| **5 Autonomous Agents** | Volatility, Risk, Strategy, Sentiment, Execution monitoring |
+| **Backtesting Laboratory** | Event-driven backtesting with walk-forward analysis |
+| **AI-Powered Intelligence** | Automated market briefings, anomaly explanations, alert prioritization |
+| **Risk Management** | Sharpe, Sortino, VaR, CVaR, drawdown analysis |
+| **Autonomous Alerts** | Severity-scored alerts with cooldown and prioritization |
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -78,7 +78,7 @@
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 sentinelquant-ai/
@@ -128,7 +128,7 @@ sentinelquant-ai/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -181,7 +181,7 @@ python scripts/run_agents.py
 
 ---
 
-## 🤖 Autonomous Monitoring Agents
+## Autonomous Monitoring Agents
 
 | Agent | Monitors | Alert Types |
 |---|---|---|
@@ -193,7 +193,7 @@ python scripts/run_agents.py
 
 ---
 
-## 📊 Quantitative Analytics
+## Quantitative Analytics
 
 ### Technical Indicators (25+)
 - **Trend**: SMA, EMA, MACD, ADX
@@ -215,7 +215,7 @@ python scripts/run_agents.py
 
 ---
 
-## 🧪 AI/ML Models
+## AI/ML Models
 
 ### LSTM Forecaster
 - Multi-layer LSTM with self-attention mechanism
@@ -234,7 +234,7 @@ python scripts/run_agents.py
 
 ---
 
-## 🔬 Research Context
+## Research Context
 
 This platform demonstrates competency in:
 
@@ -246,7 +246,7 @@ This platform demonstrates competency in:
 
 ---
 
-## 📝 API Documentation
+## API Documentation
 
 Interactive docs available at `http://localhost:8000/docs` (Swagger UI)
 
@@ -265,18 +265,9 @@ Interactive docs available at `http://localhost:8000/docs` (Swagger UI)
 | GET | `/api/v1/backtest/compare/{symbol}` | Compare strategies |
 | GET | `/api/v1/alerts/` | Get all monitoring alerts |
 
----
 
-## 🏆 Resume-Ready Description
 
-> **SentinelQuant AI** — Built a production-grade autonomous crypto market monitoring platform combining LSTM/Transformer deep learning forecasting (PyTorch), multi-agent AI orchestration (5 autonomous monitoring agents), and institutional-grade quantitative analytics (25+ technical indicators, 4 volatility estimators, GMM regime detection). Engineered FastAPI backend with async PostgreSQL, real-time WebSocket data ingestion via CCXT, event-driven backtesting engine with walk-forward validation, and 8-page Streamlit analytics dashboard with Plotly visualizations. Deployed via Docker Compose with structured logging and comprehensive test suite.
-
-### ATS Keywords
-`Python` `FastAPI` `PyTorch` `TensorFlow` `LSTM` `Transformer` `Quantitative Analysis` `Time Series` `Machine Learning` `Deep Learning` `AI Agents` `LangChain` `Autonomous Systems` `Risk Management` `Backtesting` `Technical Analysis` `Volatility Modeling` `Market Microstructure` `PostgreSQL` `Docker` `WebSocket` `CCXT` `Crypto` `Streamlit` `Plotly` `Pandas` `NumPy` `Scikit-learn` `REST API` `Async Python` `Multi-Agent Systems`
-
----
-
-## 📜 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
