@@ -1,0 +1,25 @@
+# SentinelQuant AI — Git Ignore
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.env.local
+*.log
+logs/
+data/historical/
+models/*.pt
+models/*.h5
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+node_modules/
+.pytest_cache/
+.coverage
+htmlcov/

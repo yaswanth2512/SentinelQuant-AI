@@ -1,0 +1,74 @@
+# ============================================================
+# SentinelQuant AI — Production Dependencies
+# ============================================================
+
+# ── Core Framework ───────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# ── Database ─────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+psycopg2-binary==2.9.10
+
+# ── Data & Analytics ─────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.6.1
+statsmodels==0.14.4
+ta-lib==0.5.1
+
+# ── Deep Learning ────────────────────────────────────────────
+torch==2.5.1
+tensorflow==2.18.0
+
+# ── LLM & Agentic AI ────────────────────────────────────────
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-community==0.3.14
+openai==1.58.1
+
+# ── Market Data ──────────────────────────────────────────────
+ccxt==4.4.35
+websockets==14.1
+aiohttp==3.11.11
+
+# ── Visualization ────────────────────────────────────────────
+plotly==5.24.1
+streamlit==1.41.1
+streamlit-autorefresh==1.0.1
+
+# ── Caching & Queue ──────────────────────────────────────────
+redis==5.2.1
+celery==5.4.0
+
+# ── Monitoring & Logging ─────────────────────────────────────
+loguru==0.7.3
+rich==13.9.4
+prometheus-client==0.21.1
+
+# ── Sentiment / NLP ──────────────────────────────────────────
+transformers==4.47.1
+textblob==0.18.0
+tweepy==4.14.0
+praw==7.8.1
+
+# ── HTTP & Utilities ─────────────────────────────────────────
+httpx==0.28.1
+orjson==3.10.12
+python-dateutil==2.9.0
+pytz==2024.2
+
+# ── Testing ──────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+httpx==0.28.1
+
+# ── Docker & DevOps ──────────────────────────────────────────
+gunicorn==23.0.0
