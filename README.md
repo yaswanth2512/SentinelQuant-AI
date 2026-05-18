@@ -17,7 +17,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 **SentinelQuant AI** is a production-grade, research-oriented autonomous crypto market monitoring and strategy intelligence platform. It combines **quantitative analytics**, **deep learning forecasting**, **multi-agent AI orchestration**, and **real-time market surveillance** into a unified platform designed for institutional quant research.
 
