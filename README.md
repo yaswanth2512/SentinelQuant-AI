@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Streamlit-1.41-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-Agents-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
 
 ---
@@ -30,6 +31,7 @@
 | **AI Forecasting** | LSTM + Transformer ensemble with MC Dropout confidence intervals |
 | **5 Autonomous Agents** | Volatility, Risk, Strategy, Sentiment, Execution monitoring |
 | **Backtesting Laboratory** | Event-driven backtesting with walk-forward analysis |
+| **C++ Monitoring Engine** | Low-level C++ daemon with POSIX threads for high-performance anomaly logging |
 | **AI-Powered Intelligence** | Automated market briefings, anomaly explanations, alert prioritization |
 | **Risk Management** | Sharpe, Sortino, VaR, CVaR, drawdown analysis |
 | **Autonomous Alerts** | Severity-scored alerts with cooldown and prioritization |
@@ -74,6 +76,18 @@
 │              DATA & STORAGE LAYER                   │
 │     PostgreSQL  │  Redis  │  Parquet Cache          │
 └─────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────┐
+│             LOW-LEVEL C++ DIAGNOSTICS LAYER         │
+│                                                     │
+│  ┌──────────────────────────────────────────────┐   │
+│  │ C++ Monitoring Engine (TCP IPC)              │   │
+│  │ ├─ TCP Server (Python Client Integration)    │   │
+│  │ └─ Multi-Threaded Logger (pthread)           │   │
+│  │    ├─ Alert Worker Queue                     │   │
+│  │    └─ Metrics Worker Queue                   │   │
+│  └──────────────────────────────────────────────┘   │
+└─────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -110,6 +124,10 @@ sentinelquant-ai/
 │   └── backtesting/           # Backtesting laboratory
 │       ├── engine.py          # Event-driven with slippage modeling
 │       └── strategies.py      # Momentum, Mean Reversion, Trend Following
+├── cpp_engine/                # High-Performance C++ Diagnostics
+│   ├── CMakeLists.txt         # Build configuration
+│   ├── include/               # C++ Headers (Logger, TcpServer, MonitoringEngine)
+│   └── src/                   # C++ Implementation (pthreads, IPC sockets)
 ├── api/                       # FastAPI REST API
 │   ├── main.py                # Application entry point
 │   └── routes/                # API endpoint handlers
@@ -240,9 +258,10 @@ This platform demonstrates competency in:
 
 1. **Quantitative Research**: Advanced volatility modeling (Parkinson, Garman-Klass, Yang-Zhang), regime detection via GMM, risk-adjusted performance metrics
 2. **AI/ML Engineering**: Production LSTM/Transformer architectures with uncertainty quantification, ensemble learning
-3. **Autonomous Systems**: Multi-agent architecture with lifecycle management, alert prioritization, cooldown mechanisms
-4. **Financial Engineering**: Backtesting with slippage modeling, walk-forward validation, strategy comparison
-5. **Infrastructure**: Async Python, FastAPI, PostgreSQL, Docker, WebSockets, structured logging
+3. **High-Performance Systems**: C++ multi-threaded monitoring daemon using POSIX threads, TCP IPC communication
+4. **Autonomous Systems**: Multi-agent architecture with lifecycle management, alert prioritization, cooldown mechanisms
+5. **Financial Engineering**: Backtesting with slippage modeling, walk-forward validation, strategy comparison
+6. **Infrastructure**: Async Python, FastAPI, PostgreSQL, Docker, WebSockets, structured logging
 
 ---
 

@@ -50,6 +50,19 @@ SentinelQuant AI follows a layered, modular architecture inspired by institution
 │   │ Ingestion     │  │  (7 tables)  │  │   (Pub/Sub)      │     │
 │   │ CCXT + WS     │  │              │  │                  │     │
 │   └──────────────┘  └──────────────┘  └──────────────────┘     │
+└──────────────────────────┬──────────────────────────────────────┘
+                           │
+┌──────────────────────────┴──────────────────────────────────────┐
+│                  DIAGNOSTICS & IPC LAYER                         │
+│                                                                  │
+│   ┌────────────────────────────────────────────────────────┐    │
+│   │              C++ MONITORING ENGINE (Daemon)             │    │
+│   │                                                         │    │
+│   │  ┌──────────┐ ┌──────────┐ ┌───────────────┐          │    │
+│   │  │TCP Server│ │Alert Thrd│ │Metrics Thread │          │    │
+│   │  │(Port 9000│ │ (pthread)│ │  (pthread)    │          │    │
+│   │  └──────────┘ └──────────┘ └───────────────┘          │    │
+│   └────────────────────────────────────────────────────────┘    │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -58,9 +71,10 @@ SentinelQuant AI follows a layered, modular architecture inspired by institution
 1. **Separation of Concerns**: Each module has a single responsibility
 2. **Async-First**: All I/O operations are async for maximum throughput
 3. **Agent Autonomy**: Each agent operates independently with its own lifecycle
-4. **Observable**: Structured logging with Loguru at every layer
-5. **Configurable**: All thresholds and parameters are environment-configurable
-6. **Testable**: Every component has unit tests with synthetic data
+4. **Cross-Language IPC**: High-speed C++ telemetry via TCP Sockets
+5. **Observable**: Structured logging with Loguru + Low-level C++ diagnostics
+6. **Configurable**: All thresholds and parameters are environment-configurable
+7. **Testable**: Every component has unit tests with synthetic data
 
 ## Data Flow
 
@@ -76,8 +90,10 @@ Exchange APIs → CCXT Adapter → Normalization → Parquet Cache
                    (LSTM/Trans)  (5 types)  (3 strategies)
                         │           │           │
                         ▼           ▼           ▼
-                    Dashboard    Alerts     Performance
-                    (Plotly)   (Prioritized) (Metrics)
+                    Dashboard   C++ Engine   Performance
+                    (Plotly)   (TCP Sockets)  (Metrics)
+                                    │
+                                 Alerts
 ```
 
 ## Database Schema
