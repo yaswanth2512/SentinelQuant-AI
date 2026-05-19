@@ -1,0 +1,1 @@
+# SentinelQuant AI — IPC Module

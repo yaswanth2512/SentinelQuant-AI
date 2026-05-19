@@ -60,5 +60,14 @@ services:
     volumes:
       - ./data:/app/data
 
+  # ── C++ Monitoring Engine ──────────────────────────────────
+  cpp_engine:
+    build:
+      context: ./cpp_engine
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./logs:/app/build
+
 volumes:
   postgres_data:
