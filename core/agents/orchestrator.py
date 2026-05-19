@@ -6,9 +6,12 @@ Coordinates all monitoring agents, aggregates alerts, and generates AI summaries
 """
 from __future__ import annotations
 import asyncio
+import os
 from typing import Any, Dict, List, Optional
 from datetime import datetime, timezone
 from loguru import logger
+
+from core.ipc.tcp_client import CppIpcClient
 
 from core.agents.base_agent import BaseMonitoringAgent, Alert
 from core.agents.volatility_agent import VolatilityMonitoringAgent
@@ -32,6 +35,7 @@ class AgentOrchestrator:
     def __init__(self):
         self.agents: Dict[str, BaseMonitoringAgent] = {}
         self._running = False
+        self.cpp_client = CppIpcClient(host="cpp_engine" if os.environ.get("DOCKER_ENV") else "127.0.0.1", port=9000)
         self._initialize_agents()
         logger.info(f"AgentOrchestrator initialized | agents={len(self.agents)}")
 
@@ -55,10 +59,13 @@ class AgentOrchestrator:
         for name, task in tasks.items():
             try:
                 results[name] = await task
+                self.cpp_client.send_metric(f"agent_{name}", 1.0)
             except Exception as e:
                 logger.error(f"Agent {name} failed: {e}")
                 results[name] = {"status": "error", "error": str(e)}
+                self.cpp_client.send_metric(f"agent_{name}_error", 1.0)
 
+        self.cpp_client.send_metric("orchestrator_cycle", 1.0)
         return results
 
     def get_all_alerts(self, severity_filter: Optional[str] = None) -> List[Dict]:
@@ -69,6 +76,8 @@ class AgentOrchestrator:
                 if severity_filter and alert.severity.value != severity_filter:
                     continue
                 all_alerts.append(alert.to_dict())
+                # Forward to C++ engine
+                self.cpp_client.send_alert(alert.to_dict())
         all_alerts.sort(key=lambda a: a["timestamp"], reverse=True)
         return all_alerts
 
